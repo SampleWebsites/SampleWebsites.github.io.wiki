@@ -1,0 +1,3 @@
+Welcome to the SampleWebsites.github.io wiki!
+
+/DIV team helps you create and publish your own website without knowing how to code. All you need to do is choose the available designs below or even customize your own website. You can send us a website template that you've made or an existing website that you wish to copy the website layout. There are plenty of unique website designs out there. You can choose which color you like for your own website.
